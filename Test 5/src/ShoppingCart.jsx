@@ -83,6 +83,8 @@ function ShoppingCart() {
 
       <input
         type="number"
+        min={0}
+        step={2}
         placeholder="Price"
         value={price}
         onChange={(e) => setPrice(e.target.value)}
